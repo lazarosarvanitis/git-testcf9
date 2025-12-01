@@ -1,0 +1,8 @@
+### IntelliJ IDEA ###
+out/
+.idea/
+GitTestCF9.iml
+**/*.log
+
+### Mac OS ###
+.DS_store
