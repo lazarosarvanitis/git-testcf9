@@ -3,6 +3,7 @@ out/
 .idea/
 GitTestCF9.iml
 **/*.log
+git-testcf9.iml
 
 ### Mac OS ###
 .DS_store
